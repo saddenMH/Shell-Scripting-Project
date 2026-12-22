@@ -1,6 +1,6 @@
 Task & Project Manager
 ENCS3130 - Linux Laboratory
-Group members: Aseel and Sadeen
+
 
 Running the program:
 ./taskman.sh
@@ -18,7 +18,7 @@ Cron was tested using a two-minute interval.
 Seven notification entries were generated automatically.
 The schedule was then changed to daily at 08:00.
 
-Aseel's Test Cases:
+ Test Cases:
 Reference date: 2026-12-17
 Dataset: T016-T030
 
