@@ -1,0 +1,15 @@
+T016|P001|Prepare report|High|Pending|2026-12-14|Study|-|none|2026-12-01|-
+T017|P001|Review notes|Medium|Pending|2026-12-17|Study|-|none|2026-12-01|-
+T018|P001|Finish assignment|High|In-Progress|2026-12-19|Study|-|none|2026-12-01|-
+T019|P001|Submit report|High|Pending|2026-12-20|Study|T016|none|2026-12-01|-
+T020|P001|Prepare presentation|Medium|Pending|2026-12-22|Study|T019|none|2026-12-01|-
+T021|P002|Write documentation|Low|Pending|2026-12-24|Work|-|none|2026-12-01|-
+T022|P002|Fix errors|High|In-Progress|2026-12-15|Work|-|none|2026-12-01|-
+T023|P002|Run tests|Medium|Pending|2026-12-18|Work|T022|none|2026-12-01|-
+T024|P002|Review project|Low|Pending|2026-12-28|Work|-|none|2026-12-01|-
+T025|P002|Design interface|High|Completed|2026-12-12|Work|-|none|2026-12-01|2026-12-10
+T026|P001|Read chapter|Low|Completed|2026-12-13|Study|-|none|2026-12-01|2026-12-15
+T027|P001|Organize files|Low|Pending|2026-12-17|Personal|-|none|2026-12-01|-
+T028|P002|Check results|Medium|Pending|2026-12-21|Work|T023|none|2026-12-01|-
+T029|P001|Study networks|High|Pending|2026-12-16|Study|-|none|2026-12-01|-
+T030|P002|Update documents|Medium|In-Progress|2026-12-23|Work|-|none|2026-12-01|-
